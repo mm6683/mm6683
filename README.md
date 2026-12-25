@@ -1,7 +1,7 @@
 Hi 👋 My name is Midas M.
 ========================
 
-Student in computer science.
+Tech hobbyist.
 ----------------------------------
 
 *   🌍  I'm based in Belgium
